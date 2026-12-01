@@ -1,0 +1,19 @@
+Create a single portrait image of a FICTIONAL, SYNTHETIC Chinese everyday working-note page. This is a sample for testing extraction of handwriting habits, NOT a real person's handwriting. Plain off-white unruled paper viewed straight on, no desk, shadows or props. Small printed footer outside the notes: "SYNTHETIC / 合成示例".
+
+Make the writing genuinely casual and visibly nonuniform, like an ordinary working note rather than a carefully copied page, calligraphy, a handwriting font, or a neat school worksheet. Thin dark blue ballpoint appearance, some pale parts within strokes, uneven character widths, varied simplifications and joins. The same 记 should have recognizably different forms in different locations: sometimes its left part is detached, elsewhere lightly joined; the interlinear inserted 记 is much smaller. Keep every intended character readable. Do not make each glyph a uniformly neat square.
+
+Use LOCALLY RELATED variation rather than random rotation: a short run of words can rise slightly; the next run settles lower. The long first numbered item gradually crowds toward its right end, with narrower spacing and slightly smaller characters; no exaggerated global slope. The short second item has more open spacing and a different start offset. The final afterthought sits lower with more space above it and slightly looser, less finished letter forms. Vary character size within each line moderately and visibly, with a few larger characters and several compressed neighbors. Do not align lines to an invisible perfect grid. Preserve ample unused paper below, but let the long item approach the right margin.
+
+Handwritten content, with the following paragraph/line organization and exact FINAL EFFECTIVE TEXT:
+随手记
+今天把书桌整理了一下。
+记下两件事：
+① 明天带笔记本，下午 3:30 再看。
+② 先记重点，再慢慢整理。
+记得留点空白，后面还要补。
+
+Make the title casual and only modestly larger than the body, left aligned but not exactly with the following line. Give it a single imperfect short underline.
+Include these two specific correction events:
+- In the second line write 今天把书书桌整理了一下。 Clearly strike out only the FIRST of the two adjacent 书 glyphs with a conspicuous diagonal blue slash extending beyond that glyph. Keep the second 书 untouched. This produces the effective text 今天把书桌整理了一下。
+- In item ①, write 笔本 on the baseline with a smaller 记 above their gap and a small clear insertion caret. Do NOT also write 记 on the baseline. Effective text is 笔记本.
+Keep both correction marks functional and readable, not decorative. Add no other words, diagrams, symbols or invented mistakes. This image should make differing glyph forms, uneven spacing, local baseline drift, a crowded line ending, a smaller inserted character, and a looser afterthought easy to inspect.

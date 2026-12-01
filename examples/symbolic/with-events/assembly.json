@@ -1,0 +1,190 @@
+{
+  "format": "handwriting-assembly-v1",
+  "profile_id": "synthetic-notes",
+  "source_type": "synthetic",
+  "text": "记下想法。记得留白。",
+  "lines": [
+    "记下想法。",
+    "记得留白。"
+  ],
+  "tokens": [
+    {
+      "at": 1,
+      "char": "记",
+      "status": "selected",
+      "glyph": "ji-body-a",
+      "context": "body"
+    },
+    {
+      "at": 2,
+      "char": "下",
+      "status": "unobserved"
+    },
+    {
+      "at": 3,
+      "char": "想",
+      "status": "unobserved"
+    },
+    {
+      "at": 4,
+      "char": "法",
+      "status": "unobserved"
+    },
+    {
+      "at": 5,
+      "char": "。",
+      "status": "not_selected"
+    },
+    {
+      "at": 6,
+      "char": "记",
+      "status": "selected",
+      "glyph": "ji-insert",
+      "context": "interlinear"
+    },
+    {
+      "at": 7,
+      "char": "得",
+      "status": "unobserved"
+    },
+    {
+      "at": 8,
+      "char": "留",
+      "status": "unobserved"
+    },
+    {
+      "at": 9,
+      "char": "白",
+      "status": "unobserved"
+    },
+    {
+      "at": 10,
+      "char": "。",
+      "status": "not_selected"
+    }
+  ],
+  "glyphs": {
+    "ji-body-a": {
+      "char": "记",
+      "structure": [
+        "LR",
+        "讠",
+        "己"
+      ],
+      "features": [
+        "采用正文‘记下’首字中较展开的左右部件间隔",
+        "保留该实例的字身高度与连接差异"
+      ],
+      "contexts": [
+        "body"
+      ],
+      "evidence": [
+        {
+          "sample": "S01",
+          "locator": "正文‘记下两件事’首字"
+        }
+      ]
+    },
+    "ji-insert": {
+      "char": "记",
+      "structure": [
+        "LR",
+        "讠",
+        "己"
+      ],
+      "features": [
+        "明显小于正文",
+        "位于笔本之间上方的行间空间"
+      ],
+      "contexts": [
+        "interlinear"
+      ],
+      "evidence": [
+        {
+          "sample": "S01",
+          "locator": "编号①笔本之间上方的补字"
+        }
+      ]
+    }
+  },
+  "applications": [
+    {
+      "habit": "h-local-height",
+      "span": [
+        1,
+        4
+      ]
+    },
+    {
+      "habit": "h-afterthought",
+      "span": [
+        6,
+        10
+      ]
+    }
+  ],
+  "events": [
+    {
+      "kind": "strike",
+      "habit": "h-strike",
+      "before": 1,
+      "discarded": "记"
+    },
+    {
+      "kind": "insert",
+      "habit": "h-insert",
+      "span": [
+        6,
+        6
+      ],
+      "content": "记"
+    }
+  ],
+  "habits": {
+    "h-afterthought": {
+      "scope": "page",
+      "instruction": "作为本次补充句安排在下一视觉行，其前留白参考样本末行与列表之间的较大距离。",
+      "evidence": [
+        {
+          "sample": "S01",
+          "locator": "编号②与末行补充句之间"
+        }
+      ]
+    },
+    "h-insert": {
+      "scope": "mark",
+      "action": "insert",
+      "instruction": "漏字缩小写到间隙上方，以插入符定位；有效正文只计一次。",
+      "evidence": [
+        {
+          "sample": "S01",
+          "locator": "编号①笔本之间上方的记与插入符"
+        }
+      ]
+    },
+    "h-local-height": {
+      "scope": "group",
+      "instruction": "保留相邻字大小及上下位置差异，不对齐成等大方框。",
+      "evidence": [
+        {
+          "sample": "S01",
+          "locator": "第二行‘书桌整理了一下’局部"
+        }
+      ]
+    },
+    "h-strike": {
+      "scope": "mark",
+      "action": "strike",
+      "instruction": "以一条明显斜线划除多写的单字，保留原字但明确作废。",
+      "evidence": [
+        {
+          "sample": "S01",
+          "locator": "第二行两个书中第一个被划除的书"
+        }
+      ]
+    }
+  },
+  "samples": {
+    "S01": "../../synthetic/reference.png"
+  }
+}

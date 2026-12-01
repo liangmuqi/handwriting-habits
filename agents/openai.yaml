@@ -1,0 +1,4 @@
+interface:
+  display_name: "个人书写习惯"
+  short_description: "提取汉字数字英文与符号的实际写法，按作者档案保存并组合复现书写习惯"
+  default_prompt: "使用 $handwriting-habits 分析我的手稿，提取汉字、数字、英文和符号的实际字形、连写及布局，保存有证据的作者档案，再按指定正文组合绘制页面。"

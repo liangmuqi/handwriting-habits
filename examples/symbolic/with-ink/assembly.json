@@ -1,0 +1,193 @@
+{
+  "format": "handwriting-assembly-v1",
+  "profile_id": "synthetic-notes",
+  "source_type": "synthetic",
+  "text": "记下想法。记得留白。",
+  "lines": [
+    "记下想法。",
+    "记得留白。"
+  ],
+  "tokens": [
+    {
+      "at": 1,
+      "char": "记",
+      "status": "selected",
+      "glyph": "ji-body-a",
+      "context": "body"
+    },
+    {
+      "at": 2,
+      "char": "下",
+      "status": "unobserved"
+    },
+    {
+      "at": 3,
+      "char": "想",
+      "status": "unobserved"
+    },
+    {
+      "at": 4,
+      "char": "法",
+      "status": "unobserved"
+    },
+    {
+      "at": 5,
+      "char": "。",
+      "status": "selected",
+      "glyph": "period-circle",
+      "context": "body"
+    },
+    {
+      "at": 6,
+      "char": "记",
+      "status": "selected",
+      "glyph": "ji-body-b",
+      "context": "body"
+    },
+    {
+      "at": 7,
+      "char": "得",
+      "status": "unobserved"
+    },
+    {
+      "at": 8,
+      "char": "留",
+      "status": "unobserved"
+    },
+    {
+      "at": 9,
+      "char": "白",
+      "status": "unobserved"
+    },
+    {
+      "at": 10,
+      "char": "。",
+      "status": "selected",
+      "glyph": "period-circle",
+      "context": "body"
+    }
+  ],
+  "glyphs": {
+    "ji-body-a": {
+      "char": "记",
+      "structure": [
+        "LR",
+        "讠",
+        "己"
+      ],
+      "features": [
+        "采用正文‘记下’首字中较展开的左右部件间隔",
+        "保留该实例的字身高度与连接差异"
+      ],
+      "contexts": [
+        "body"
+      ],
+      "evidence": [
+        {
+          "sample": "S01",
+          "locator": "正文‘记下两件事’首字"
+        }
+      ]
+    },
+    "ji-body-b": {
+      "char": "记",
+      "structure": [
+        "LR",
+        "讠",
+        "己"
+      ],
+      "features": [
+        "采用末行‘记得’首字的宽窄与收笔",
+        "不把部件位置统一成 ji-body-a"
+      ],
+      "contexts": [
+        "body"
+      ],
+      "evidence": [
+        {
+          "sample": "S01",
+          "locator": "末行‘记得留点空白’首字"
+        }
+      ]
+    },
+    "period-circle": {
+      "char": "。",
+      "structure": [
+        "WHOLE",
+        "。"
+      ],
+      "features": [
+        "小圈状句号",
+        "按局部文字间距放置，不占统一方格"
+      ],
+      "contexts": [
+        "body"
+      ],
+      "evidence": [
+        {
+          "sample": "S01",
+          "locator": "末行‘后面还要补’句末"
+        }
+      ]
+    }
+  },
+  "applications": [
+    {
+      "habit": "h-local-height",
+      "span": [
+        1,
+        4
+      ]
+    },
+    {
+      "habit": "h-afterthought",
+      "span": [
+        6,
+        10
+      ]
+    },
+    {
+      "habit": "h-ink-blue",
+      "span": [
+        1,
+        10
+      ]
+    }
+  ],
+  "events": [],
+  "habits": {
+    "h-afterthought": {
+      "scope": "page",
+      "instruction": "作为本次补充句安排在下一视觉行，其前留白参考样本末行与列表之间的较大距离。",
+      "evidence": [
+        {
+          "sample": "S01",
+          "locator": "编号②与末行补充句之间"
+        }
+      ]
+    },
+    "h-ink-blue": {
+      "scope": "page",
+      "instruction": "采用参考页可见的细蓝色墨迹，保留细连接与较重笔段的相对差异；不统一成等粗纯蓝，也不凭空增加断墨或渗化。笔具型号未知。",
+      "evidence": [
+        {
+          "sample": "S01",
+          "locator": "标题、记下句首与末行的蓝色笔迹"
+        }
+      ]
+    },
+    "h-local-height": {
+      "scope": "group",
+      "instruction": "保留相邻字大小及上下位置差异，不对齐成等大方框。",
+      "evidence": [
+        {
+          "sample": "S01",
+          "locator": "第二行‘书桌整理了一下’局部"
+        }
+      ]
+    }
+  },
+  "samples": {
+    "S01": "../../synthetic/reference.png"
+  }
+}

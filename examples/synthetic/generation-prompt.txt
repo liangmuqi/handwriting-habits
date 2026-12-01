@@ -1,0 +1,26 @@
+Generate a NEW handwritten page using the provided SYNTHETIC reference image as the sole handwriting reference. It is a fictional demonstration, not a real identified person's handwriting. Use its observable writing habits and variations, not its original words. Do not copy the source sentences. Portrait, plain off-white UNRULED paper, front-facing, no desk or props.
+
+The primary aim is to APPLY THE OBSERVED HABITS, including their inconsistency. Preserve the reference's thin blue linework with some pale or broken parts, character-width and size differences, unequal spaces, local baseline changes, and different forms of repeated 记. Do not regularize the writing into a neat font, tidy copying exercise, uniformly sized squares or perfectly aligned rows. Also do not inject arbitrary chaos: use local relationships observed in the reference. A short run can rise slightly while neighboring letters settle; the long numbered item can become tighter near its end; interlinear insertion is smaller; the final afterthought is separated more generously and has looser letter shapes.
+
+Actual observed source evidence:
+- S01 title has a single slightly uneven underline and is left placed without perfect alignment to the body.
+- Body characters in 书桌整理了一下 differ in height/size and local placement.
+- The source's longest numbered line is more compact at its right end.
+- The circled 1 and 2 are hand-drawn and differ in circle shape.
+- The source crosses out one extra character with a clear diagonal slash and inserts a smaller 记 above 笔本 with a caret.
+These are observations of one synthetic page, not universal rules or frequency estimates. For this test use exactly the two correction events below, and do not add others.
+
+FINAL EFFECTIVE TEXT (five fixed lines, exact characters, numbers, punctuation and order; deletion excluded, insertion counted once):
+阅读随记
+今天读了两页，留下几个问题。
+① 明天带笔记本，下午 3:30 再读。
+② 先记问题，再慢慢整理。
+记得留点空白，后面继续补。
+
+Page arrangement: the title should be only moderately larger than the body and have one imperfect underline. Keep the five content lines separated, with visibly unequal spacing between content groups, and a larger gap before the final afterthought. Let the long item ① approach the right margin with modest end compression. Vary individual widths, heights and local baseline as in the reference rather than evenly justifying the line. Leave unused paper below.
+
+Correction E01: On the second content line, physically write 今天读了两两页，留下几个问题。 Then clearly cross out ONLY THE FIRST 两 in the adjacent 两两 pair with one conspicuous diagonal blue slash that extends beyond that glyph. Keep the second 两 intact. Final effective text is 今天读了两页，留下几个问题。 The canceled glyph must be recognizable but unmistakably deleted.
+Correction E02: On item ①, the BASELINE text is exactly ① 明天带笔本，下午 3:30 再读。 Write a smaller 记 above the gap between 笔 and 本, with a clear insertion caret at that gap. There must be NO 记 on the baseline. Final effective text is ① 明天带笔记本，下午 3:30 再读。
+All other content is written normally. Keep ① and ② as hand-drawn circled numbers, keep 3:30 exactly, and keep all commas and full stops.
+
+Outside the handwriting at the bottom, add a small printed footer exactly "SYNTHETIC OUTPUT / 合成生成". This is a demonstration label, not part of the effective body. Add no other text or marks.

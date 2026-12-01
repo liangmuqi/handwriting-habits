@@ -1,0 +1,15 @@
+{
+  "profile_id": "synthetic-notes",
+  "text": "记下想法。记得留白。",
+  "lines": ["记下想法。", "记得留白。"],
+  "selections": [
+    {"at": 1, "glyph": "ji-body-a", "context": "body"},
+    {"at": 5, "glyph": "period-circle", "context": "body"},
+    {"at": 6, "glyph": "ji-body-b", "context": "body"},
+    {"at": 10, "glyph": "period-circle", "context": "body"}
+  ],
+  "applications": [
+    {"habit": "h-local-height", "span": [1, 4]},
+    {"habit": "h-afterthought", "span": [6, 10]}
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "format": "handwriting-symbols-v1",
+  "profile_id": "synthetic-notes",
+  "source_type": "synthetic",
+  "samples": {"S01": "../synthetic/reference.png"},
+  "glyphs": {
+    "ji-body-a": {
+      "char": "记",
+      "structure": ["LR", "讠", "己"],
+      "features": ["采用正文‘记下’首字中较展开的左右部件间隔", "保留该实例的字身高度与连接差异"],
+      "contexts": ["body"],
+      "evidence": [{"sample": "S01", "locator": "正文‘记下两件事’首字"}]
+    },
+    "ji-body-b": {
+      "char": "记",
+      "structure": ["LR", "讠", "己"],
+      "features": ["采用末行‘记得’首字的宽窄与收笔", "不把部件位置统一成 ji-body-a"],
+      "contexts": ["body"],
+      "evidence": [{"sample": "S01", "locator": "末行‘记得留点空白’首字"}]
+    },
+    "ji-insert": {
+      "char": "记",
+      "structure": ["LR", "讠", "己"],
+      "features": ["明显小于正文", "位于笔本之间上方的行间空间"],
+      "contexts": ["interlinear"],
+      "evidence": [{"sample": "S01", "locator": "编号①笔本之间上方的补字"}]
+    },
+    "period-circle": {
+      "char": "。",
+      "structure": ["WHOLE", "。"],
+      "features": ["小圈状句号", "按局部文字间距放置，不占统一方格"],
+      "contexts": ["body"],
+      "evidence": [{"sample": "S01", "locator": "末行‘后面还要补’句末"}]
+    }
+  },
+  "habits": {
+    "h-ink-blue": {
+      "scope": "page",
+      "instruction": "采用参考页可见的细蓝色墨迹，保留细连接与较重笔段的相对差异；不统一成等粗纯蓝，也不凭空增加断墨或渗化。笔具型号未知。",
+      "evidence": [{"sample": "S01", "locator": "标题、记下句首与末行的蓝色笔迹"}]
+    },
+    "h-local-height": {
+      "scope": "group",
+      "instruction": "保留相邻字大小及上下位置差异，不对齐成等大方框。",
+      "evidence": [{"sample": "S01", "locator": "第二行‘书桌整理了一下’局部"}]
+    },
+    "h-afterthought": {
+      "scope": "page",
+      "instruction": "作为本次补充句安排在下一视觉行，其前留白参考样本末行与列表之间的较大距离。",
+      "evidence": [{"sample": "S01", "locator": "编号②与末行补充句之间"}]
+    },
+    "h-insert": {
+      "scope": "mark",
+      "action": "insert",
+      "instruction": "漏字缩小写到间隙上方，以插入符定位；有效正文只计一次。",
+      "evidence": [{"sample": "S01", "locator": "编号①笔本之间上方的记与插入符"}]
+    },
+    "h-strike": {
+      "scope": "mark",
+      "action": "strike",
+      "instruction": "以一条明显斜线划除多写的单字，保留原字但明确作废。",
+      "evidence": [{"sample": "S01", "locator": "第二行两个书中第一个被划除的书"}]
+    }
+  }
+}

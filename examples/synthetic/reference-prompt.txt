@@ -1,0 +1,16 @@
+Create one flat, front-facing full notebook page, a SYNTHETIC handwriting study fixture. It must not imitate any real identified person. Portrait orientation, off-white paper, very faint horizontal notebook rules, generous margins, no surrounding desk or objects. At the bottom outside the handwritten content add a small clean printed footer: "SYNTHETIC REFERENCE / 合成示例".
+
+The main content is Chinese handwriting in thin dark blue ink: small rounded semi-cursive strokes, slight right lean, readable connected strokes, mostly even line spacing with modest natural variation, and subtle differences in repeated characters. Use a slightly larger handwritten title followed by numbered notes and a final unnumbered paragraph. Preserve the full page and margins, no cropping. The writing occupies the upper two-thirds of the page. Avoid random decorative scribbles.
+
+The FINAL EFFECTIVE TEXT, after interpreting the two specified correction marks, is exactly:
+练字记录
+1. 今天整理书桌，留下两页空白。
+2. 记下想法，也记下问题。
+3. 明天带笔记本，下午 3:30 再看。
+记得慢一点，写清楚就好。
+
+Include exactly two legible correction examples:
+1. In numbered line 1, write 整理书书桌, but strike through only the FIRST of the adjacent 书 characters with one short horizontal ink stroke. The crossed-out 书 remains faintly recognizable. The remaining effective text is 整理书桌.
+2. In numbered line 3, the main baseline must read 明天带笔本，下午 3:30 再看。 Write the missing 记 smaller just above the gap between 笔 and 本, with a clear small insertion caret pointing at that gap. There must not also be a 记 on the baseline. The effective text is 明天带笔记本，下午 3:30 再看。
+
+Let numbered line 1 run slightly closer to the right margin, with mild spacing compression near its end. Keep other lines naturally shorter; do not force justification. Keep a modest extra gap before the final paragraph. All Chinese text, numbering and punctuation must be legible. No extra text apart from the specified footer. This is a single still image, not a video or diagram.
